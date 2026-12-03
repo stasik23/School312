@@ -1,12 +1,10 @@
 # Адмінка сайту школи (Decap CMS). Відкривається за адресою /admin/
 #
-# Вхід через GitHub. REPO_OWNER/school312-site та адресу OAuth-сервера
-# потрібно замінити під час налаштування (див. README.md).
+# Вхід через GitHub (OAuth через Netlify: Site configuration → Access & security → OAuth).
 backend:
   name: github
-  repo: REPO_OWNER/school312-site
+  repo: stasik23/School312
   branch: main
-  base_url: https://OAUTH_WORKER_URL   # адреса Cloudflare Worker для входу через GitHub
   commit_messages:
     create: "Додано: {{collection}} «{{slug}}»"
     update: "Змінено: {{collection}} «{{slug}}»"
